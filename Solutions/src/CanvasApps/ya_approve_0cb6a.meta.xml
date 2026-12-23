@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>ya_approve_0cb6a</Name>
+  <AppVersion>2026-12-23T07:18:57Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.26121.9.0</CreatedByClientVersion>
+  <MinClientVersion>3.26121.9.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"640","primaryDeviceHeight":"1136","sienaVersion":"20261223T071348Z-3.22013.7.0","deviceCapabilities":"","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Phone","publisherVersion":"3.26121.9","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false","showStatusBar":"false","m365CopilotSettingValue":"0"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>RGBA(0,176,240,1)</BackgroundColor>
+  <DisplayName>ApprovalApp</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{"c59f9ffb-5ce7-4400-ac40-f50e425371d2":{"id":"/providers/microsoft.powerapps/apis/shared_office365users","displayName":"Office 365 ユーザー","iconUri":"https://static.powerapps.com/resource/ppcr/releases/v1.0.1834/1.0.1834.5105/office365users/icon.png","dataSources":["Office365ユーザー"],"dependencies":[],"dependents":[],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Standard","actions":["UserProfileV2","SearchUserV2"]}}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified"}},"dataSources":{"Items":{"entitySetName":"ya_items","logicalName":"ya_item"},"ユーザー ":{"entitySetName":"systemusers","logicalName":"systemuser"},"FileAttachments":{"entitySetName":"fileattachments","logicalName":"fileattachment"}}}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"ya_item","componenttype":1},{"logicalname":"systemuser","componenttype":1},{"logicalname":"fileattachment","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/ya_approve_0cb6a_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/ya_approve_0cb6a_DocumentUri.msapp</DocumentUri>
+</CanvasApp>

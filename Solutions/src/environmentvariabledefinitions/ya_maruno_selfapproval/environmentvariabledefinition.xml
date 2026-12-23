@@ -1,0 +1,14 @@
+<environmentvariabledefinition schemaname="ya_maruno_selfapproval">
+  <defaultvalue>いいえ</defaultvalue>
+  <description default="「はい」にすると、申請者が自分の申請の承認者になることを認める">
+    <label description="「はい」にすると、申請者が自分の申請の承認者になることを認める" languagecode="1041" />
+  </description>
+  <displayname default="Maruno 申請者自身の承認">
+    <label description="Maruno 申請者自身の承認" languagecode="1041" />
+  </displayname>
+  <introducedversion>1.1.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>
